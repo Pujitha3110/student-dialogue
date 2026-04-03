@@ -1,0 +1,33 @@
+{
+  "name": "student-dialogue",
+  "version": "1.0.0",
+  "description": "Online Debate & Discussion Platform for structured debates and meaningful discussions",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-deps": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "seed": "cd backend && npm run seed",
+    "start": "cd backend && npm start"
+  },
+  "keywords": [
+    "debate",
+    "discussion",
+    "education",
+    "react",
+    "nodejs",
+    "mongodb",
+    "socket.io"
+  ],
+  "author": "Student Dialogue Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
